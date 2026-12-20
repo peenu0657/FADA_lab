@@ -2,12 +2,12 @@
 
 ## Output
 
-![Terminal output](exp1_output.png)
+![Terminal output](<Screenshot 2026-12-20 111243.png>)
 
 ## combined_result.json
 
-![Part 1](exp1_json_1.png)
+![Part 1](<Screenshot 2026-12-20 111647.png>)
 
-![Part 2](exp1_json_2.png)
+![Part 2](<Screenshot 2026-12-20 111707.png>)
 
-![Part 3](exp1_json_3.png)
+![Part 3](<Screenshot 2026-12-20 111730.png>)
