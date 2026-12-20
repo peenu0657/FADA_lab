@@ -1,0 +1,10 @@
+[
+  {"userId": 1, "id": 1, "title": "sample post one", "body": "offline data"},
+  {"userId": 2, "id": 2, "title": "sample post two", "body": "offline data"},
+  {"userId": 3, "id": 3, "title": "sample post three", "body": "offline data"},
+  {"userId": 4, "id": 4, "title": "sample post four", "body": "offline data"},
+  {"userId": 5, "id": 5, "title": "sample post five", "body": "offline data"},
+  {"userId": 6, "id": 6, "title": "sample post six", "body": "offline data"},
+  {"userId": 7, "id": 7, "title": "sample post seven", "body": "offline data"},
+  {"userId": 8, "id": 8, "title": "sample post eight", "body": "offline data"}
+]

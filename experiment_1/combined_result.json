@@ -1,0 +1,146 @@
+[
+    {
+        "roll_no": "101",
+        "name": "latta",
+        "marks": {
+            "maths": 85,
+            "physics": 78,
+            "chemistry": 92,
+            "english": 74,
+            "computer": 88
+        },
+        "total": 417,
+        "percentage": 83.4,
+        "grade": "A+",
+        "supplementary": {
+            "post_id": 1,
+            "post_title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit"
+        }
+    },
+    {
+        "roll_no": "102",
+        "name": "Bhavya",
+        "marks": {
+            "maths": 67,
+            "physics": 72,
+            "chemistry": 58,
+            "english": 80,
+            "computer": 70
+        },
+        "total": 347,
+        "percentage": 69.4,
+        "grade": "B",
+        "supplementary": {
+            "post_id": 2,
+            "post_title": "qui est esse"
+        }
+    },
+    {
+        "roll_no": "103",
+        "name": "Charan",
+        "marks": {
+            "maths": 45,
+            "physics": 52,
+            "chemistry": 48,
+            "english": 60,
+            "computer": 55
+        },
+        "total": 260,
+        "percentage": 52.0,
+        "grade": "C",
+        "supplementary": {
+            "post_id": 3,
+            "post_title": "ea molestias quasi exercitationem repellat qui ipsa sit aut"
+        }
+    },
+    {
+        "roll_no": "104",
+        "name": "Divya",
+        "marks": {
+            "maths": 92,
+            "physics": 95,
+            "chemistry": 89,
+            "english": 90,
+            "computer": 97
+        },
+        "total": 463,
+        "percentage": 92.6,
+        "grade": "O",
+        "supplementary": {
+            "post_id": 4,
+            "post_title": "eum et est occaecati"
+        }
+    },
+    {
+        "roll_no": "105",
+        "name": "mohan",
+        "marks": {
+            "maths": 38,
+            "physics": 42,
+            "chemistry": 35,
+            "english": 50,
+            "computer": 40
+        },
+        "total": 205,
+        "percentage": 41.0,
+        "grade": "D",
+        "supplementary": {
+            "post_id": 5,
+            "post_title": "nesciunt quas odio"
+        }
+    },
+    {
+        "roll_no": "106",
+        "name": "Farhan",
+        "marks": {
+            "maths": 76,
+            "physics": 81,
+            "chemistry": 69,
+            "english": 72,
+            "computer": 78
+        },
+        "total": 376,
+        "percentage": 75.2,
+        "grade": "A",
+        "supplementary": {
+            "post_id": 6,
+            "post_title": "dolorem eum magni eos aperiam quia"
+        }
+    },
+    {
+        "roll_no": "107",
+        "name": "Gayatri",
+        "marks": {
+            "maths": 88,
+            "physics": 84,
+            "chemistry": 91,
+            "english": 86,
+            "computer": 90
+        },
+        "total": 439,
+        "percentage": 87.8,
+        "grade": "A+",
+        "supplementary": {
+            "post_id": 7,
+            "post_title": "magnam facilis autem"
+        }
+    },
+    {
+        "roll_no": "108",
+        "name": "Harsha",
+        "marks": {
+            "maths": 59,
+            "physics": 63,
+            "chemistry": 55,
+            "english": 68,
+            "computer": 61
+        },
+        "total": 306,
+        "percentage": 61.2,
+        "grade": "B",
+        "supplementary": {
+            "post_id": 8,
+            "post_title": "dolorem dolore est ipsam"
+        }
+    }
+]
